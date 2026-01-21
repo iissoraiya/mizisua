@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #p4 {
+            border: 1px solid black;
+            width: 100px;
+            height: 200px;
+            overflow: scroll;
+        }
+    </style>
+</head>
+<script>
+    function welcomeMessage() {
+        alert("Welcome to my page!");
+    }
+</script>
+<body onload = "welcomeMessage()">
+    <p onmouseover = "mouseEnter()" onmouseleave = "mouseLeave()" id = "p1">Paragraph number 1</p>
+    <p ondblclick = "doubleClick()">Paragraph number 2</p>
+    <p id="p3">Paragraph number 3</p>
+    <p onscroll="onScroll()"id="p4">Paragraph number 4. Scroll me for a surprise!<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    </p>
+
+    <script>
+        function mouseEnter() {
+            document.getElementById("p1").style.backgroundColor = "lightgreen";
+            document.getElementById("p3").style.backgroundColor = "lightgreen";
+        }
+        function mouseLeave() {
+            document.getElementById("p1").style.backgroundColor = "white";
+            document.getElementById("p3").style.backgroundColor = "white";
+        }
+        function doubleClick() {
+            alert("You double clicked the 2nd paragraph!");
+        }
+        function onScroll() {
+            document.write("WAHHH!!! you bombed the page.")
+            document.write.src = "https://media.tenor.com/3iuNvkNhFtMAAAAM/shocked.gif"
+        }
+    </script>
+
+</body>
+</html>
